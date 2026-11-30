@@ -1,0 +1,18 @@
+{
+  "name": "Xiangqi AI",
+  "short_name": "Xiangqi AI",
+  "description": "A wooden Chinese chess board in your browser. Play Red or Black against an AI model on any OpenAI-compatible endpoint — every move is checked against the legal move list, and illegal attempts are reversed and replayed. No key needed: a built-in engine plays offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eddf",
+  "theme_color": "#a3311d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
