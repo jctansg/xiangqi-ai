@@ -5,7 +5,7 @@
 // same-origin files and allow-listed CDN hosts are cached; user-configured
 // API calls are never intercepted.
 
-const CACHE = 'xiangqi-ai-v1';
+const CACHE = 'xiangqi-ai-v2';
 
 // Origins we treat as immutable CDN assets (versioned URLs, safe to cache
 // aggressively). Covers Google Fonts — the only external dependency the
